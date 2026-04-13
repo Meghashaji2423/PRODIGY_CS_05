@@ -25,24 +25,6 @@ This tool is created for **EDUCATIONAL PURPOSES ONLY**. By using this software, 
 - Imprisonment
 - Permanent ban from network security careers
 
----
-
-## 📋 Table of Contents
-
-- [Features](#features)
-- [Requirements](#requirements)
-- [Installation](#installation)
-- [Quick Start](#quick-start)
-- [Usage Guide](#usage-guide)
-- [Understanding the Output](#understanding-the-output)
-- [Examples](#examples)
-- [Troubleshooting](#troubleshooting)
-- [Technical Details](#technical-details)
-- [Defense Against Sniffing](#defense-against-sniffing)
-- [Project Structure](#project-structure)
-- [License](#license)
-
----
 
 ## ✨ Features
 
